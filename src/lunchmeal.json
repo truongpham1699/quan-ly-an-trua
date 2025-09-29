@@ -1,0 +1,208 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Nguyễn Văn Chủ Quán",
+      "username": "admin",
+      "password": "123",
+      "role": "admin"
+    },
+    {
+      "id": "u2",
+      "name": "Trần Thị Khách",
+      "username": "user1",
+      "password": "123",
+      "role": "user"
+    },
+    {
+      "id": "u1758723567323",
+      "name": "Trường",
+      "username": "truong166",
+      "password": "16061999",
+      "role": "user"
+    },
+    {
+      "id": "u1758723650957",
+      "name": "Người 2",
+      "username": "user2",
+      "password": "123",
+      "role": "user"
+    },
+    {
+      "id": "u1758725664798",
+      "name": "Hường",
+      "username": "user3",
+      "password": "123",
+      "role": "user"
+    }
+  ],
+  "restaurants": [
+    {
+      "id": "r1",
+      "name": "Cơm Tấm 123",
+      "description": "Chuyên các món cơm tấm sườn bì chả",
+      "address": "123 Lê Lợi, Q.1",
+      "ownerId": "u1",
+      "image": "https://kanawa.vn/wp-content/uploads/2022/08/tone-mau-bang-hieu-com-tam-bat-mat.jpg"
+    },
+    {
+      "id": "1758722617766",
+      "name": "Cơm sinh viên",
+      "description": "Chỗ bán cơm sinh viên",
+      "address": "Xã Kim Anh , Hà Nội",
+      "image": "https://afamilycdn.com/150157425591193600/2020/3/13/9-15840863123442103358400.jpg",
+      "ownerId": "u2"
+    },
+    {
+      "id": "1758805254904",
+      "name": "Nhà Hàng Sóc Sơn",
+      "description": "Đủ thập cẩm đồ ăn ",
+      "address": "Sóc Sơn, Hà Nội",
+      "image": "https://bepos.io/wp-content/uploads/2023/06/logo-nha-hang-dep-7.jpg",
+      "ownerId": "u1758725664798"
+    },
+    {
+      "id": "1759055734289",
+      "name": "Quán ăn nhà Trường",
+      "description": "Đầy đủ món ăn bình dân của người Hải Phòng",
+      "address": "Hải Phòng",
+      "image": "https://ticotravel.com.vn/wp-content/uploads/2022/05/lau-cua-dong-hai-phong-1.jpg",
+      "ownerId": "u1758723567323"
+    }
+  ],
+  "foods": [
+    {
+      "id": "f1",
+      "name": "Cơm tấm sườn bì chả",
+      "description": "Món đặc trưng với đầy đủ topping",
+      "price": 45000,
+      "image": "https://statics.vinpearl.com/com-tam-ngon-o-sai-gon-0_1630562640.jpg",
+      "status": "available",
+      "restaurantId": "r1",
+      "category": "Cơm"
+    },
+    {
+      "id": "f2",
+      "name": "Cơm sườn nướng",
+      "description": "Sườn nướng mật ong thơm ngon",
+      "price": 40000,
+      "status": "out_of_stock",
+      "restaurantId": "1758805254904",
+      "image": "https://th.bing.com/th/id/R.6fff7ddcf5f8f2a2668b7105cd33c1c4?rik=ATKn2VfAYnBkIA&riu=http%3a%2f%2f2.bp.blogspot.com%2f-WO-6xDoUnMs%2fUrRqik5uQ-I%2fAAAAAAAABFE%2fwpv2aYXUvYI%2fs1600%2fIMG_5425.JPG&ehk=h7KWpGgveTI25h45YBpl9hif4OR8zT83ifwQyx%2fdlto%3d&risl=&pid=ImgRaw&r=0",
+      "category": "Cơm"
+    },
+    {
+      "id": "1758722783975",
+      "name": "Bánh đa thập cẩm ",
+      "description": "Gồm trứng, xương ninh, gạch cua",
+      "price": 35000,
+      "image": "https://blogcdn.muaban.net/wp-content/uploads/2022/08/10130756/com-sinh-vien-4.jpg",
+      "status": "available",
+      "restaurantId": "1758722617766",
+      "category": "Phở"
+    },
+    {
+      "id": "1758986317529",
+      "name": "Mỳ Ý Bò Bằm",
+      "description": "Mì Ý ăn kèm với bò bằm sốt cà chua",
+      "price": 40000,
+      "image": "https://tiki.vn/blog/wp-content/uploads/2023/04/cach-lam-mi-y.jpg",
+      "status": "available",
+      "restaurantId": "1758805254904",
+      "category": "Mì sợi"
+    },
+    {
+      "id": "1758987772593",
+      "name": "Bò xào măng trúc",
+      "description": "Thịt bò thăn xào với măng trúc tươi",
+      "price": 45000,
+      "image": "https://tse2.mm.bing.net/th/id/OIP.IYUJkJm8ze4DR9Ut5TX_UQHaEy?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "status": "available",
+      "restaurantId": "1758805254904",
+      "category": "Món xào"
+    },
+    {
+      "id": "1758987913337",
+      "name": "Đậu tẩm hành",
+      "description": "Đậu hũ rán thêm mỡ hành",
+      "price": 30000,
+      "image": "https://img-global.cpcdn.com/recipes/644b167e8efc27c2/680x482cq70/tahu-goreng-gurih-cabe-garam-foto-resep-utama.jpg",
+      "status": "out_of_stock",
+      "restaurantId": "1758805254904",
+      "category": "Món chiên"
+    },
+    {
+      "id": "1758988019969",
+      "name": "Ếch rang muối",
+      "description": "Đùi ếch làm da rang cùng muối xả lá lốt",
+      "price": 50000,
+      "image": "https://tse4.mm.bing.net/th/id/OIP.OjgxoeP0dc-NlYz0GDm9OgHaEK?rs=1&pid=ImgDetMain&o=7&rm=3",
+      "status": "available",
+      "restaurantId": "1758805254904",
+      "category": "Món chiên"
+    },
+    {
+      "id": "1758988141810",
+      "name": "Nầm heo cháy tỏi",
+      "description": "Nầm lợn chiên ăn kèm với tỏi và đậu bắp chiên giòn",
+      "price": 45000,
+      "image": "https://cdn.tgdd.vn/Files/2023/11/16/1555097/nam-heo-la-gi-cach-chon-mua-nam-heo-ngon-sach-202311160852091403.jpg",
+      "status": "available",
+      "restaurantId": "1758805254904",
+      "category": "Món chiên"
+    },
+    {
+      "id": "1758988225753",
+      "name": "Đuôi lợn luộc",
+      "description": "Món luộc duy nhất không nghĩ là ăn được",
+      "price": 60000,
+      "image": "https://i.ytimg.com/vi/Y1np9y4b6jQ/maxresdefault.jpg",
+      "status": "available",
+      "restaurantId": "1758805254904",
+      "category": "Món luộc"
+    },
+    {
+      "id": "1758988292897",
+      "name": "Tóp dưa chua",
+      "description": "Tóp mỡ ráo dầu ăn kèm với dưa góp hoặc dưa cải muối",
+      "price": 30000,
+      "image": "https://cdn.abphotos.link/photos/resized/x/2023/05/20/1684553153_0XJtSkQjCLgamTAP_1684562139-phplgkacc.png",
+      "status": "out_of_stock",
+      "restaurantId": "1758805254904",
+      "category": "Món chiên"
+    },
+    {
+      "id": "1759055874931",
+      "name": "Bánh đa cua Hải Phòng",
+      "description": "Bánh đa đỏ to ăn cùng với nước dùng cua kèm topping đủ loại ",
+      "price": 35000,
+      "image": "https://haiphongtop10.net/wp-content/uploads/banh-da-cua-hai-phong-3_1630591586.png",
+      "status": "available",
+      "restaurantId": "1759055734289",
+      "category": "Bánh đa"
+    }
+  ],
+  "orders": [
+    {
+      "id": "9ee7",
+      "userId": "u1758723650957",
+      "restaurantId": "1758805254904",
+      "items": [
+        {
+          "foodId": "f2",
+          "quantity": 2
+        }
+      ],
+      "status": "delivered",
+      "subtotal": 80000,
+      "shippingFee": 12000,
+      "tax": 8000,
+      "totalPrice": 100000,
+      "invoice": true,
+      "createdAt": "2025-09-28T13:23:52.035Z",
+      "completedBy": "owner",
+      "cancelledBy": "owner",
+      "confirmedByUser": true
+    }
+  ]
+}
